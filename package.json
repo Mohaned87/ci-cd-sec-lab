@@ -1,0 +1,12 @@
+{
+  "name": "ci-cd-sec-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'OK' && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
